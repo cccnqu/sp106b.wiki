@@ -8,3 +8,4 @@
 
 * git bash (含 MinGW)
 
+在 git bash 下編譯 CUnit 成功。
