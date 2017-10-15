@@ -1,5 +1,11 @@
 # C 語言
 
+## 底層技術
+
+* [C 语言编程透视 (書)](https://tinylab.gitbooks.io/cbook/)
+* [Shell 编程范例 (書)](https://tinylab.gitbooks.io/shellbook/)
+
+
 ## 單元測試
 
 * [C 語言單元測試](cunitTest)
