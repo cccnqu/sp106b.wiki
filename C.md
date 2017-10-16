@@ -1,5 +1,9 @@
 # C 語言
 
+## 課程
+
+* [Notes on Data Structures and Programming Techniques (CPSC 223, Spring 2015)](http://cs.yale.edu/homes/aspnes/classes/223/notes.html)
+
 ## 底層技術
 
 * [C 语言编程透视 (書)](https://tinylab.gitbooks.io/cbook/)
