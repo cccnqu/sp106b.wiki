@@ -7,5 +7,6 @@
 * [第 12 章 -- 作業系統](chapter12)
 * [參考文獻](reference)
 * [C 語言](C)
+* [C++](Cpp)
 * [Linux](linux)
 * [案例](case)
