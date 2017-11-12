@@ -1,5 +1,7 @@
 # 系統程式 -- 案例研究
 
+* https://github.com/posborne/linux-programming-interface-exercises
+
 * https://github.com/sysprog21/
   * https://github.com/sysprog21/full-stack-hello
   * https://github.com/sysprog21/phonebook
