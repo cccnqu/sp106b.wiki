@@ -37,3 +37,9 @@ Vim 其實沒這麼難呀，新手只要學會幾招，就基本上可以丟掉�
 喔，對了，注意指令的大小寫。請確定 Caps Lock 的燈是滅的再來按指令。
 
 * [Vim 圖解鍵盤指令](https://www.facebook.com/photo.php?fbid=1576645182611803&set=gm.1051391024877613&type=3&theater)
+
+## Expect
+
+自動登入後執行 shell script 的工具
+
+* [Expect妙用無窮](https://wirelessr.gitbooks.io/working-life/content/expectmiao_yong_wu_qiong.html)
