@@ -1,5 +1,8 @@
 # 系統程式 -- 案例研究
 
+* [The Linux Programming Interface 國際中文版](http://www.books.com.tw/products/0010731018)
+  * https://github.com/bradfa/tlpi-dist
+
 * http://man7.org/tlpi/index.html
   * https://github.com/bradfa/tlpi-dist
 
