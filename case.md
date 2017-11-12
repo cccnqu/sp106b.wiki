@@ -1,6 +1,18 @@
 # 系統程式 -- 案例研究
 
 * https://github.com/sysprog21/
+  * https://github.com/sysprog21/full-stack-hello
+  * https://github.com/sysprog21/phonebook
+  * https://github.com/sysprog21/clz-tests
+  * https://github.com/sysprog21/phonebook-concurrent
+  * https://github.com/sysprog21/rubi
+
+* https://github.com/jserv
+  * https://github.com/jserv/mini-arm-os
+  * https://github.com/jserv/amacc
+  * https://github.com/jserv/full-stack-hello
+  * https://github.com/jserv/matrix_oo
+  * https://github.com/jserv/linux-0.11-lab
 
 ## PhoneBook
 
