@@ -1,5 +1,10 @@
 # Linux
 
+## System Programming
+
+* Linux System Programming (Robert Love)
+  * https://moodle2.units.it/pluginfile.php/110718/mod_resource/content/2/Linux%20System%20Programming%2C%202nd%20Edition.pdf
+
 ## Vim
 
 * https://www.facebook.com/fred.chien.9/posts/1032633070083367
