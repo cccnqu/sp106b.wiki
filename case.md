@@ -1,5 +1,8 @@
 # 系統程式 -- 案例研究
 
+* http://man7.org/tlpi/index.html
+  * https://github.com/bradfa/tlpi-dist
+
 * https://github.com/posborne/linux-programming-interface-exercises
 
 * https://github.com/sysprog21/
