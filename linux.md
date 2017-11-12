@@ -9,6 +9,7 @@
   * http://www.jollen.org/blog/2007/03/mmap_vma.html
 * epoll : event polling
   * https://zh.wikipedia.org/wiki/Epoll
+  * https://baike.baidu.com/item/mmap/1322217?fr=ala0_1_1
 
 ## Vim
 
