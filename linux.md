@@ -2,6 +2,7 @@
 
 ## System Programming
 
+* [The Linux Programming Interface 國際中文版 (上冊 + 下冊) ](https://www.tenlong.com.tw/products/9487001021035)
 * Linux System Programming (Robert Love)
   * https://moodle2.units.it/pluginfile.php/110718/mod_resource/content/2/Linux%20System%20Programming%2C%202nd%20Edition.pdf
 
