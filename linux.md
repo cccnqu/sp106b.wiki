@@ -1,5 +1,29 @@
 # Linux
 
+## Win10 底下的 linux
+
+先在搜尋裡找《開發人員專用設定》後，啟動《開發人員模式》，接著以系統管理員身分執行下列指令。
+
+```
+C:\Windows\system32>bash
+-- 搶鮮版 (Beta) 功能 --
+這會在 Windows 上安裝 Ubuntu，它是由 Canonical
+散佈，而且根據其下列條款授權使用:
+https://aka.ms/uowterms
+
+若要使用此功能，您必須啟用「開發人員模式」。
+
+C:\Windows\system32>bash
+-- 搶鮮版 (Beta) 功能 --
+這會在 Windows 上安裝 Ubuntu，它是由 Canonical
+散佈，而且根據其下列條款授權使用:
+https://aka.ms/uowterms
+
+輸入 "Y" 以繼續: y
+正在從 Windows 市集下載... 100%
+正在解壓縮檔案系統，這只需要幾分鐘的時間...
+```
+
 ## System Programming
 
 * [The Linux Programming Interface 國際中文版 (上冊 + 下冊) ](https://www.tenlong.com.tw/products/9487001021035)
