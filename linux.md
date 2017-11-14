@@ -2,6 +2,9 @@
 
 ## Win10 底下的 linux
 
+* [Windows Subsystem for Linux Documentation](https://msdn.microsoft.com/en-us/commandline/wsl/about)
+* [內建Linux子系統，Windows 10將可執行Ubuntu與Bash工具](http://www.pcdiy.com.tw/detail/3780)
+
 先在搜尋裡找《開發人員專用設定》後，啟動《開發人員模式》，接著以系統管理員身分執行下列指令。
 
 ```
