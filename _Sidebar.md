@@ -8,5 +8,6 @@
 * [參考文獻](reference)
 * [C 語言](C)
 * [C++](Cpp)
+* [Go 語言](go)
 * [Linux](linux)
 * [案例](case)
