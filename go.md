@@ -2,7 +2,7 @@
 
 * [官網 -- A tour of Go](https://tour.golang.org/list)  (讚!)
   * 目前看到這裡 https://go-tour-zh-tw.appspot.com/methods/1
-* [中文 gitbook : Build Web Application with Golang] (讚!)(https://astaxie.gitbooks.io/build-web-application-with-golang/content/zh/)
+* [中文 gitbook : Build Web Application with Golang](https://astaxie.gitbooks.io/build-web-application-with-golang/content/zh/)  (讚!)
   * [1.1安装 Go](https://astaxie.gitbooks.io/build-web-application-with-golang/content/zh/01.1.html)
   * [5.4 使用PostgreSQL数据库](https://astaxie.gitbooks.io/build-web-application-with-golang/content/zh/05.4.html)
 * [菜鳥教程 - Go 語言](http://www.runoob.com/go/go-tutorial.html)
