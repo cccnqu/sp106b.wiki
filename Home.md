@@ -8,7 +8,25 @@
 
 當您已經從 Nand2tetris (Part I, 1-5 章) 學會電腦硬體的設計原理之後，就可以開始學習《系統軟體》的部分了！
 
-## 教材
+## 學習資源
+
+* nane2tetris 官網 -- http://www.nand2tetris.org/
+* [Coursera -- Nand to Tetris Part I](https://www.coursera.org/learn/build-a-computer)
+* [Coursera -- Nand to Tetris Part II](https://www.coursera.org/learn/nand2tetris2)
+* 陳鍾誠的系統程式書 -- http://sp1.wikidot.com/
+
+## 補充資源
+
+* [菜鳥教程 C 語言入門](http://www.runoob.com/cprogramming/c-tutorial.html)
+* [菜鳥教程 C++ 入門](http://www.runoob.com/cplusplus/cpp-tutorial.html)
+* [菜鳥教程 Linux 入門](http://www.runoob.com/linux/linux-tutorial.html)
+* Go 語言之旅 -- https://go-tour-zh-tw.appspot.com/
+* [陳鍾誠的語言處理技術電子書 (SlideShare)](https://www.slideshare.net/ccckmit/ss-15898210)
+  * 第二章 -- 生成語法
+  * 第五章 -- 語法剖析
+* [本課程的 wiki 筆記](wiki)
+
+## nand2tetris 相關
 
 * 開放課程： [coursera:nand2tetris](https://www.coursera.org/course/nand2tetris1) 。
  * 官方網站： <http://nand2tetris.org/>
