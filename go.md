@@ -6,6 +6,7 @@
   * [1.1安装 Go](https://astaxie.gitbooks.io/build-web-application-with-golang/content/zh/01.1.html)
   * [5.4 使用PostgreSQL数据库](https://astaxie.gitbooks.io/build-web-application-with-golang/content/zh/05.4.html)
 * [菜鳥教程 - Go 語言](http://www.runoob.com/go/go-tutorial.html)
+* 安裝 -- http://steventtud.logdown.com/posts/2016/01/09/install-go-in-mac-osx-with-homebrew
 
 ## Linux
 
