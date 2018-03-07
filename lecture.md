@@ -1,8 +1,7 @@
 * 第 1 周 : 簡介 -- git/sp106b/nand2tetris Part II/計算語言學/生成語法, genExp C 語言版
 * 第 2 周 : 語言生成 -- genExp, genWhile, genFunction, genProgram, chapter 9, 基礎 C 語言
 * 第 3 周 : 語言剖析 -- parseExp, parseWhile, parseFunction, parseProgram, chapter 10
-* 第 4 周 : 中間碼產生
-  * compileExp, compileWhile, compileFunction, compileProgram, chapter 11
+* 第 4 周 : 碼產生 -- compileExp, compileWhile, compileFunction, compileProgram, chapter 11
 * 第 5 周 : Hack 語言與編譯器 -- Chapter 9, 10, 11
 * 第 6 周 : 考前複習 -- 語法理論/編譯器/生成與剖析/中間碼/Hack 語言與編譯器
 * 第 7 周 : 期中考 -- 語法理論/編譯器/生成與剖析/中間碼/Hack 語言與編譯器
