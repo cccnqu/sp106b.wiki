@@ -25,7 +25,7 @@
 * 第 14 周 : 編譯器 -- rubi 解析
   * https://github.com/embedded2015/rubi
 * 第 15 周 : 作業系統 -- hackOS
-  * 
+  * http://www.nand2tetris.org/lectures/PDF/lecture%2012%20OS.pdf
 * 第 16 周 : 考前複習 -- 虛擬機/組譯器/中間碼/組合語言/機器碼/OS/hackOS
 * 第 17 周 : 期末考 -- 虛擬機/組譯器/中間碼/組合語言/機器碼/OS/hackOS
 * 第 18 周 : 考後解答 -- 語法理論/編譯器/生成與剖析/中間碼/OS/hackOS
