@@ -13,6 +13,7 @@
 * nane2tetris 官網 -- http://www.nand2tetris.org/
 * [Coursera -- Nand to Tetris Part I](https://www.coursera.org/learn/build-a-computer)
 * [Coursera -- Nand to Tetris Part II](https://www.coursera.org/learn/nand2tetris2)
+* [Nand2tetris -- 動手設計電腦的軟硬體](https://mdbookspace.com/view/nand2tetris/)
 * 陳鍾誠的系統程式書 -- http://sp1.wikidot.com/
 
 ## 補充資源
