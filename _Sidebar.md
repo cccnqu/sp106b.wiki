@@ -11,4 +11,5 @@
 * [Go 語言](go)
 * [Linux](linux)
 * [案例](case)
+* [理論](theory)
 * [授課時程表](lecture)
