@@ -21,3 +21,9 @@ int 80
 ```
 	
 做80號中斷，kernel就會根據CPU暫存器的值，知道要Jump到那一個 system call routine去做一些動作 (在/usr/src/linux/archi/xxxxx/kernel/entry.S)， 那function call呢?例如printf scanf最後到要存取螢幕鍵盤時， 去看libc的source code， 其實也要用read/write來存取device file 這時又會放個中斷80了。
+
+...
+
+所以為什麼gcc可以做cross compiler呢?因為他知道每個cpu的指令的長相， 知道每個OS的要求，知道ELF的格式，它只是在建造出一個image而已。所以用 shell script也 能作出一個compiler，原理只要把該放的字串，該放的Byte長相，放進檔案就 可以了。
+
+...
