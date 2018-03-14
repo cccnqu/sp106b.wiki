@@ -7,7 +7,7 @@
 
 ## gcc與System call
 
-來源： http://www.study-area.org/cyril/opentools/opentools/x952.html
+以下文章來源： http://www.study-area.org/cyril/opentools/opentools/x952.html
 
 所有user建立的執行檔都是user space，只有 OS kenrel的執行程式碼才是kernel space 程式碼。 當user程式想要存取電腦上重要資源時 抱歉不準，你放一隻病毒我format硬碟還得了， 因此都必須透過System Call這個系統提供的函式API來由kernel幫你做， 通常切換到kernel的是你的程式裡面呼叫了例如fork, open, read, write， 這時編譯器分析c程式碰到這些system call， 會先放個system call ID到暫存器， 例如
 
