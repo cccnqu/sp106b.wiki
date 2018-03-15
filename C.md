@@ -1,6 +1,11 @@
 # C 語言
 
-* [《C语言的面向对象（面向较大型软件）》ppt分享和ppt注解](https://mp.weixin.qq.com/s?__biz=MzAwMDUwNDgxOA%3D%3D&mid=2652662655&idx=1&sn=d9fc4751170b083acd233dee91d54059)
+C 詭異離奇，缺陷重重，卻獲得了巨大的成功 -- <sub>Dennis Ritchie</sub>
+
+## 陷阱
+
+1. 宣告 int a[10] 後，如果真的存取 a[10] 就完蛋了 ... (因為只有 a[0..9] ...)
+2. 
 
 ## Makefile
 
@@ -58,3 +63,8 @@ $@ : 屬於目標條件，也就是 foo.o
 * git bash (含 MinGW)
 
 在 git bash 下編譯 CUnit 成功。
+
+## 參考文獻
+
+* [《C语言的面向对象（面向较大型软件）》ppt分享和ppt注解](https://mp.weixin.qq.com/s?__biz=MzAwMDUwNDgxOA%3D%3D&mid=2652662655&idx=1&sn=d9fc4751170b083acd233dee91d54059)
+
