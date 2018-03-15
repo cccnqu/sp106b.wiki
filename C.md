@@ -1,6 +1,6 @@
 # C 語言
 
-C 詭異離奇，缺陷重重，卻獲得了巨大的成功 -- <sub>Dennis Ritchie</sub>
+C 詭異離奇，缺陷重重，卻獲得了巨大的成功  <sub>(Dennis Ritchie)</sub>
 
 ## 陷阱
 
