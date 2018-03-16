@@ -2,7 +2,13 @@
 
 C 詭異離奇，缺陷重重，卻獲得了巨大的成功  <sub>(Dennis Ritchie)</sub>
 
-## 
+## 安裝
+
+我們使用 gcc ，gcc 的安裝方法請參考下列網址：
+
+* https://github.com/cccnqu/course/wiki/Gcc
+
+## 陷阱
 
 * C/C++ 語言新手十三誡(The Thirteen Commandments for Newbie C/C++ Programmers),  by Khoguan Phuann
   * https://www.ptt.cc/bbs/C_and_CPP/M.1465304337.A.9F2.html
@@ -23,8 +29,6 @@ C 詭異離奇，缺陷重重，卻獲得了巨大的成功  <sub>(Dennis Ritchi
 13. 函式內 new 出來的空間記得要讓主程式的指標接住                       40/860
 ```
 * [冼鏡光 -- 使用浮點數最最基本的觀念](http://blog.dcview.com/article.php?a=VmhQNVY%2BCzo%3D)
-
-## 陷阱
 
 1. 宣告 int a[10] 後，如果真的存取 a[10] 就完蛋了 ... (因為只有 a[0..9] ...)
 2. 在指標參數裡修改指標是沒用的 .... (因為指標參數傳的也是《位址值》)
