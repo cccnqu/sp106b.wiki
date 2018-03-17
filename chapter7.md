@@ -7,7 +7,58 @@
 
 ## Hack VM 虛擬堆疊機
 
-範例：https://github.com/cccnqu/sp106b/blob/master/more/nand2tetris/07/BasicTest.vm
+## 範例 : SimpleAdd
+
+虛擬機中間碼： https://github.com/cccnqu/sp106b/blob/master/more/nand2tetris/07/SimpleAdd.vm
+
+```
+// Pushes and adds two constants.
+push constant 7
+push constant 8
+add
+```
+
+轉換成組合語言後: https://github.com/cccnqu/sp106b/blob/master/more/nand2tetris/07/BasicTest.asm
+
+```
+// push constant 7
+@7
+D=A
+@SP
+A=M
+M=D
+@SP
+M=M+1
+// push constant 8
+@8
+D=A
+@SP
+A=M
+M=D
+@SP
+M=M+1
+// add
+@SP
+M=M-1
+@SP
+A=M
+D=M
+@SP
+M=M-1
+@SP
+A=M
+A=M
+D=D+A
+@SP
+A=M
+M=D
+@SP
+M=M+1
+```
+
+## 範例 : BasicTest
+
+虛擬機中間碼： https://github.com/cccnqu/sp106b/blob/master/more/nand2tetris/07/BasicTest.vm
 
 ```
 // Executes pop & push commands using the virtual memory segments.
