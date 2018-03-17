@@ -36,9 +36,9 @@ if (x < 153) {let city = ”Paris”;}
 </tokens>
 ```
 
-## Hack 語言的結構
+## Jack 語言的結構
 
-```
+```jack
 class ClassName
 {
   field variable declarations;
@@ -60,7 +60,7 @@ class ClassName
 
 ## 典型的語法範例
 
-```
+```bnf
 program: statement;
 statement: whileStatement
         | ifStatement
