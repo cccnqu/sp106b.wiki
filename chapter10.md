@@ -78,6 +78,14 @@ expression: // definition of an expression comes here
         // more definitions follow
 ```
 
+## Jack 的設計原則
+
+* The Jack language is intentionally simple:
+  * Statement prefixes: let, do, ...
+  * No operator priority
+  * No error checking
+  * Basic data types, etc.
+
 ## Jack 的 BNF
 
 https://github.com/wokibe/Jack2C/blob/master/bnf.txt
@@ -171,4 +179,5 @@ longComment     = '/*' (printable | newline)* '*/'  ; not nestable
 printable       = %x20-7e
 newline         = %x0D                              ; for *nix OS sytems
 ```
+
 
