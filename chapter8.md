@@ -52,7 +52,9 @@ if-goto LOOP_START  // If counter > 0, goto LOOP_START
 push local 0
 ```
 
-* https://github.com/cccnqu/sp106b/blob/master/more/nand2tetris/08/ProgramFlow/BasicLoop/BasicLoop.asm
+## 函數呼叫
+
+* 範例 -- https://github.com/cccnqu/sp106b/blob/master/more/nand2tetris/08/ProgramFlow/BasicLoop/BasicLoop.asm
 
 BasicLoop.asm
 
