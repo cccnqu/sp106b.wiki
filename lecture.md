@@ -7,7 +7,9 @@
 * 第 4 周 : 碼產生 -- compileExp, compileWhile, compileFunction, compileProgram, chapter 11
   * https://mdbookspace.com/view/c2/basic.md
 * 第 5 周 : Hack 語言與編譯器 -- Chapter 9, 10, 11
+  * http://www.nand2tetris.org/lectures/PDF/lecture%2010%20compiler%20I.pdf
   * https://mdbookspace.com/view/c2/memory.md
+  * https://github.com/cccnqu/sp106b/wiki/chapter10
 * 第 6 周 : 考前複習 -- 語法理論/編譯器/生成與剖析/中間碼/Hack 語言與編譯器
   * https://mdbookspace.com/view/c0/
 * 第 7 周 : 期中考 -- 語法理論/編譯器/生成與剖析/中間碼/Hack 語言與編譯器
