@@ -6,8 +6,8 @@
   * https://mdbookspace.com/view/c/include.md
 * 第 4 周 : 碼產生 -- compileExp, compileWhile, compileFunction, compileProgram, chapter 11
   * https://mdbookspace.com/view/c2/basic.md
-  * Hack 語言 -- https://github.com/cccnqu/sp106b/wiki/chapter9
 * 第 5 周 : Hack 語言與編譯器 -- Chapter 9, 10, 11
+  * https://github.com/cccnqu/sp106b/wiki/chapter9
   * https://github.com/cccnqu/sp106b/wiki/chapter10
   * https://github.com/cccnqu/sp106b/wiki/chapter11
   * http://www.nand2tetris.org/lectures/PDF/lecture%2009%20high%20level%20language.pdf
