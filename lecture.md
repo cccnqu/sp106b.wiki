@@ -28,9 +28,10 @@
   * https://mdbookspace.com/view/c0/
 * 第 9 周 : 期中考 -- 語法理論/編譯器/生成與剖析/中間碼/Hack 語言與編譯器
 * 第 10 周 : 考後解答 -- 語法理論/編譯器/生成與剖析/中間碼/Hack 語言與編譯器
-* 第 11 周 : 作業系統 -- C 語言與 Linux 系統程式設計
+* 第 11 周 : 作業系統
+  * http://www.nand2tetris.org/lectures/PDF/lecture%2012%20OS.pdf
   * https://mdbookspace.com/view/c0/interrupt.md
-* 第 12 周 : 作業系統 -- C 語言與嵌入式系統
+* 第 12 周 : 作業系統 -- C 語言, 嵌入式系統, Linux 系統程式
   * https://mdbookspace.com/view/c0/multitask.md
 * 第 13 周 : 作業系統 -- mini-arm-os
   * https://mdbookspace.com/view/c0/preemptive.md
