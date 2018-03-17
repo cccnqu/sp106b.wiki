@@ -10,14 +10,19 @@
 * 第 5 周 : Hack 語言與編譯器 -- Chapter 9, 10, 11
   * https://github.com/cccnqu/sp106b/wiki/chapter10
   * https://github.com/cccnqu/sp106b/wiki/chapter11
+  * http://www.nand2tetris.org/lectures/PDF/lecture%2009%20high%20level%20language.pdf
   * http://www.nand2tetris.org/lectures/PDF/lecture%2010%20compiler%20I.pdf
+  * http://www.nand2tetris.org/lectures/PDF/lecture%2011%20compiler%20II.pdf
   * https://mdbookspace.com/view/c2/memory.md
 * 第 6 周 : 虛擬機 -- vm.js, chapter 7, 8, 高等 C 語言
+  * http://www.nand2tetris.org/lectures/PDF/lecture%2007%20virtual%20machine%20I.pdf
+  * http://www.nand2tetris.org/lectures/PDF/lecture%2008%20virtual%20machine%20II.pdf
   * https://github.com/cccnqu/sp106b/wiki/chapter7
   * https://github.com/cccnqu/sp106b/wiki/chapter8
   * https://mdbookspace.com/view/c0/link.md
   * https://github.com/cccnqu/sp106b/tree/master/more/nand2tetris/07
 * 第 7 周 : 組譯器 -- assembler.c, assembler.js, 高等 C 語言
+  * http://www.nand2tetris.org/lectures/PDF/lecture%2004%20machine%20language.pdf
   * https://mdbookspace.com/view/c0/makefile.md
 * 第 8 周 : 考前複習 -- 語法理論/編譯器/生成與剖析/中間碼/Hack 語言與編譯器
   * https://mdbookspace.com/view/c0/
