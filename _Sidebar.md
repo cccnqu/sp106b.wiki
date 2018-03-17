@@ -10,6 +10,7 @@
 
 ## 補充教材
 
+* [習題](exercise)
 * [補充 -- 連結器](linker)
 * [補充 -- makefile](makefile)
 * [投影片](slide)
