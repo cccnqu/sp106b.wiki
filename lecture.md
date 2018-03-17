@@ -10,14 +10,14 @@
   * http://www.nand2tetris.org/lectures/PDF/lecture%2010%20compiler%20I.pdf
   * https://mdbookspace.com/view/c2/memory.md
   * https://github.com/cccnqu/sp106b/wiki/chapter10
-* 第 6 周 : 考前複習 -- 語法理論/編譯器/生成與剖析/中間碼/Hack 語言與編譯器
-  * https://mdbookspace.com/view/c0/
-* 第 7 周 : 期中考 -- 語法理論/編譯器/生成與剖析/中間碼/Hack 語言與編譯器
-* 第 8 周 : 考後解答 -- 語法理論/編譯器/生成與剖析/中間碼/Hack 語言與編譯器
-* 第 9 周 : 虛擬機 -- vm.js, chapter 7, 8, 高等 C 語言
+* 第 6 周 : 虛擬機 -- vm.js, chapter 7, 8, 高等 C 語言
   * https://mdbookspace.com/view/c0/link.md
-* 第 10 周 : 組譯器 -- assembler.c, assembler.js, 高等 C 語言
+* 第 7 周 : 組譯器 -- assembler.c, assembler.js, 高等 C 語言
   * https://mdbookspace.com/view/c0/makefile.md
+* 第 8 周 : 考前複習 -- 語法理論/編譯器/生成與剖析/中間碼/Hack 語言與編譯器
+  * https://mdbookspace.com/view/c0/
+* 第 9 周 : 期中考 -- 語法理論/編譯器/生成與剖析/中間碼/Hack 語言與編譯器
+* 第 10 周 : 考後解答 -- 語法理論/編譯器/生成與剖析/中間碼/Hack 語言與編譯器
 * 第 11 周 : 作業系統 -- C 語言與 Linux 系統程式設計
   * https://mdbookspace.com/view/c0/interrupt.md
 * 第 12 周 : 作業系統 -- C 語言與嵌入式系統
