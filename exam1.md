@@ -4,6 +4,8 @@
 
 主題            | 投影片
 ----------------|--------------------------------------
+第 04 章 - 機器語言 | [SlideShare](http://www.nand2tetris.org/lectures/PDF/lecture%2004%20machine%20language.pdf)
+第 05 章 - 計算機結構 | [SlideShare](http://www.nand2tetris.org/lectures/PDF/lecture%2005%20computer%20architecture.pdf)
 第 06 章 - 組譯器 | [SlideShare](http://www.nand2tetris.org/lectures/PDF/lecture%2006%20assembler.pdf)
 第 07 章 - 虛擬機 1  | [SlideShare](http://www.nand2tetris.org/lectures/PDF/lecture%2007%20virtual%20machine%20I.pdf)
 第 08 章 - 虛擬機 2  | [SlideShare](http://www.nand2tetris.org/lectures/PDF/lecture%2008%20virtual%20machine%20II.pdf)
