@@ -10,6 +10,7 @@
 第 09 章 - 高階語言  | [SlideShare](http://www.nand2tetris.org/lectures/PDF/lecture%2009%20high%20level%20language.pdf)
 第 10 章 - 編譯器 1 | [SlideShare](http://www.nand2tetris.org/lectures/PDF/lecture%2010%20compiler%20I.pdf)
 第 11 章 - 編譯器 2 | [SlideShare](http://www.nand2tetris.org/lectures/PDF/lecture%2011%20compiler%20II.pdf)
+第 12 章 - 作業系統 | [SlideShare](http://www.nand2tetris.org/lectures/PDF/lecture%2012%20OS.pdf)
 
 ## 系統程式 (陳鍾誠) -- 投影片
 
