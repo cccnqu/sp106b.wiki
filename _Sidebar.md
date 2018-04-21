@@ -23,3 +23,4 @@
 * [理論](theory)
 * [授課時程表](lecture)
 * [期中考](exam1)
+* [程式欣賞](reading)
