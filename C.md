@@ -2,6 +2,10 @@
 
 C 詭異離奇，缺陷重重，卻獲得了巨大的成功  <sub>(Dennis Ritchie)</sub>
 
+## 教材
+
+* C 語言教材 -- https://mdbookspace.com/view/ccc/c1.md
+
 ## 安裝
 
 我們使用 gcc ，gcc 的安裝方法請參考下列網址：
