@@ -5,6 +5,9 @@ C 詭異離奇，缺陷重重，卻獲得了巨大的成功  <sub>(Dennis Ritchi
 ## 教材
 
 * C 語言教材 -- https://mdbookspace.com/view/ccc/c1.md
+  * 專為中學生寫的 C 語言程式書 -- https://mdbookspace.com/view/c/
+  * 高等C語言 (gitbook) -- https://shengwen1997.gitbooks.io/program_with_c/content/
+  * 用 C 語言寫《嵌入式作業系統》 -- https://mdbookspace.com/view/c0/
 
 ## 安裝
 
