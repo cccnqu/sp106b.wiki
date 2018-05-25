@@ -6,3 +6,5 @@
 | 程式 | [Jserv Mini-Arm OS](https://github.com/embedded2015/mini-arm-os)  |  |
 | 程式 | [Jserv Piko-RT](https://github.com/Piko-RT)  |  |
 | 程式 | [建立自己的作業系統 - step by step](http://fichugh.blogspot.tw/2017/04/step-by-step.html)  |  |
+
+* [CS 161: Operating Systems (Spring 2017)](http://www.eecs.harvard.edu/~cs161/syllabus.html)
