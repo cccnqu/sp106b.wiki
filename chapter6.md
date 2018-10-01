@@ -5,3 +5,5 @@
 | 範例 | [簡易組繹程式 (JavaScript)](jsSimpleAssembler.md)  |  |
 | 範例 | [簡易組繹程式 (C)](cSimpleAssembler.md)  |  |
 | 範例 | [完整組譯器程式 (JavaScript)](jsAssembler.md)  |  |
+
+補充: webAssembly -- https://openhome.cc/Gossip/WebAssembly/
