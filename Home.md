@@ -17,7 +17,8 @@
 * 陳鍾誠的系統程式書 -- http://sp1.wikidot.com/
 
 ## 補充資源
-
+* [CS:APP 課程](http://www.cs.cmu.edu/afs/cs/academic/class/15213-s18/www/schedule.html)
+  * [CS:APP 學習指引](https://hackmd.io/c/S1vGugaDQ/https%3A%2F%2Fhackmd.io%2Fs%2FSJ7V-qikG%23)
 * [菜鳥教程 C 語言入門](http://www.runoob.com/cprogramming/c-tutorial.html)
 * [菜鳥教程 C++ 入門](http://www.runoob.com/cplusplus/cpp-tutorial.html)
 * [菜鳥教程 Linux 入門](http://www.runoob.com/linux/linux-tutorial.html)
